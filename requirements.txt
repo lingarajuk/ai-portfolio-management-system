@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+tensorflow
+yfinance
+prophet
+matplotlib
+streamlit
+psycopg2-binary
+pymongo
+pytest
+py
